@@ -43,6 +43,12 @@ export interface Creator {
   borderColor: string;
 }
 
+export interface BrandItem {
+  name: string;
+  logo: string;
+  className?: string;
+}
+
 export const SKINS = [
   'bg-pink text-white',
   'bg-sun text-ink',
@@ -230,31 +236,31 @@ export const CREATORS: readonly Creator[] = [
   },
 ];
 
-export const BRANDS: readonly string[] = [
-  'Tira',
-  'Sanfe',
-  'Lakmé',
-  'Nykaa',
-  'Elle18',
-  'Maybelline',
-  'Nat Habit',
-  'Garnier',
-  'Bellavita',
-  'Johnson’s Baby',
-  'Naturali',
-  'Head & Shoulders',
-  'Novology',
-  'Plum',
-  'Everteen',
-  'Foxtale',
-  'SHEIN',
-  'NEWME',
-  'Google Gemini',
-  'Philips',
-  'Flipkart',
-  'Rapido',
-  'Uber',
-  'Godrej',
+export const BRANDS: readonly BrandItem[] = [
+  { name: 'Tira', logo: '/images/brands/tira.webp' },
+  { name: 'Sanfe', logo: '/images/brands/sanfe.png' },
+  { name: 'Lakmé', logo: '/images/brands/lakme.svg' },
+  { name: 'Nykaa', logo: '/images/brands/nykaa.svg' },
+  { name: 'Elle18', logo: '/images/brands/elle18.png', className: 'max-h-14 md:max-h-16' },
+  { name: 'Maybelline', logo: '/images/brands/maybelline.svg' },
+  { name: 'Nat Habit', logo: '/images/brands/nat-habit.webp', className: 'max-h-14 md:max-h-16' },
+  { name: 'Garnier', logo: '/images/brands/garnier.svg' },
+  { name: 'Bellavita', logo: '/images/brands/bellavita.png' },
+  { name: 'Johnson’s Baby', logo: '/images/brands/johnsons-baby.svg', className: 'max-h-14 md:max-h-16' },
+  { name: 'Naturali', logo: '/images/brands/naturali.svg' },
+  { name: 'Head & Shoulders', logo: '/images/brands/head-and-shoulders.svg', className: 'max-h-14 md:max-h-16' },
+  { name: 'Novology', logo: '/images/brands/novology.svg' },
+  { name: 'Plum', logo: '/images/brands/plum.svg', className: 'max-h-16 md:max-h-[4.5rem]' },
+  { name: 'Everteen', logo: '/images/brands/everteen.png', className: 'max-h-14 md:max-h-16' },
+  { name: 'Foxtale', logo: '/images/brands/foxtale.png' },
+  { name: 'SHEIN', logo: '/images/brands/shein.png' },
+  { name: 'NEWME', logo: '/images/brands/newme.svg', className: 'max-h-16 md:max-h-[4.5rem]' },
+  { name: 'Google Gemini', logo: '/images/brands/google-gemini.svg' },
+  { name: 'Philips', logo: '/images/brands/philips.svg' },
+  { name: 'Flipkart', logo: '/images/brands/flipkart.svg', className: 'max-h-14 md:max-h-16' },
+  { name: 'Rapido', logo: '/images/brands/rapido.svg', className: 'max-h-14 md:max-h-16' },
+  { name: 'Uber', logo: '/images/brands/uber.svg' },
+  { name: 'Godrej', logo: '/images/brands/godrej.svg', className: 'max-h-14 md:max-h-16' },
 ];
 
 export const PARTNER_REASONS: readonly string[] = [
