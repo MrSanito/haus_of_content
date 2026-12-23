@@ -30,10 +30,11 @@ export function Footer() {
           </p>
         </div>
         <Image
-          src="/images/haus-logo.jpg"
+          src="/images/haus-logo.svg"
           alt="Haus of Content logo"
           width={344}
           height={344}
+          unoptimized
           className="w-64 h-auto"
         />
       </div>
